@@ -226,7 +226,7 @@ It demonstrates practical applications of:
 
 ## 👨‍💻 Author
 
-**Ram Gavhane**
+**Ram Gangul**
 
 Built as a hands-on project to explore LangChain, LLMs, multi-agent architectures, and AI-powered research automation.
 
