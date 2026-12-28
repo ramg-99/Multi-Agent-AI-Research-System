@@ -1,0 +1,20 @@
+# Core LangChain / LCEL
+langchain
+langchain-core
+langgraph
+
+# Google Gemini models (Google AI Studio API key)
+langchain-google-genai
+
+# Research tools
+langchain-tavily
+beautifulsoup4
+requests
+lxml
+
+# Environment variables and data validation
+python-dotenv
+pydantic
+
+# Common compatibility utilities
+typing-extensions
